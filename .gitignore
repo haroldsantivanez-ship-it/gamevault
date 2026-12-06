@@ -1,0 +1,6 @@
+# Backend
+backend/node_modules/
+backend/.env
+# Flutter (además del .gitignore que crea flutter dentro de app/)
+app/build/
+app/.dart_tool/
